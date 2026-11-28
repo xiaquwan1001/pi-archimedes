@@ -1,6 +1,6 @@
 # AGENTS.md
 
-> 仓库术语（package/plugin 名、API、命令、上游文档名）保留英文原文；**汇报与新增文档正文用中文**（全局 `AGENTS.md` 开头口径）。
+> 仓库术语（package/plugin 名、API、命令、上游文档名）保留英文原文；汇报与新增文档的语言纪律见全局 `~/.pi/agent/AGENTS.md` 开头（中文交流）。
 
 Rules for AI agents working on this monorepo. **Only rules every change runs into live here.**
 The long-form procedures — adding a package, publishing, CI, dependency pins — live in
@@ -54,7 +54,7 @@ The long-form procedures — adding a package, publishing, CI, dependency pins �
 ### Verification Order (per package — the tscs are independent and may run in parallel)
 1. `npx tsc --noEmit` in the package directory
 2. If it fails: read the error → read the relevant file → fix → re-run
-3. Loop-break: if a check fails twice without edits between, **switch approach** (re-read the error, change the check surface). If it still fails, write `■ 结束` and name the blocking point — `BLOCKED` is not a stop signal
+3. Loop-break: if a check fails twice without edits between, **switch approach** (re-read the error, change the check surface). If it still fails, stop and name the blocking point — `BLOCKED` is not a stop signal（停机写法见全局规则 15）
 
 ### Commits
 - `chore:` for infra (workflows, config, README)
